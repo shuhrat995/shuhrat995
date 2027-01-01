@@ -17,9 +17,7 @@ Men **Shuhrat Madaminov**, Xorazm viloyati, Xonqa tumanida istiqomat qilaman. **
 [![Claude Code 101](https://img.shields.io/badge/Claude_Code_101-Course_Completion-D97757?style=for-the-badge)](https://academy.claude.com/verify/0ba55796621c5e85ea8b519ded6e4eed)
 
 * **Claude Code 101**, Claude Academy (2027-yil 1-yanvar): [Tekshirish](https://academy.claude.com/verify/0ba55796621c5e85ea8b519ded6e4eed)
-* **Xonqa IT Park** (2024-2026): [Sertifikatni ko'rish](https://axvsertifikat.uz/uploads/diplomas/AA0364.pdf)
 
----
 ---
 
 ## 🛠 Texnologiyalar | Tech Stack
